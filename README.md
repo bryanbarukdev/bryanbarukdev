@@ -1,31 +1,29 @@
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Bryan+Baruk+%7C+Software+Engineer;Especialista+PHP+%26+Flutter;Arquitetura+de+Sistemas+Escal%C3%A1veis" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Bryan+Baruk+%7C+Software+Engineer;PHP+%26+Flutter+Specialist;Vibe+Coding+%7C+AI-Assisted+Dev" alt="Typing SVG" />
   </a>
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="60%"/>
 </h1>
 
-
 <p align="center">
-  <img src="https://img.shields.io/badge/5%2B%20anos%20de%20experiência-3B82F6?style=for-the-badge&logoColor=white" height="28" />
-  
-  <img src="https://img.shields.io/badge/Engenheiro%20de%20Software-000000?style=for-the-badge&logo=codeium&logoColor=white" height="28" />
-  <img src="https://img.shields.io/badge/Full%20Stack-64748B?style=for-the-badge&logo=framework&logoColor=white" height="28" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=bryanbarukdev.bryanbarukdev" height="28" />
+  <img src="https://img.shields.io/badge/Software_Engineer-3B82F6?style=for-the-badge&logoColor=white" height="28" />
+  <img src="https://img.shields.io/badge/Vibe_Coding-Cursor%20%26%20DeepSeek-000000?style=for-the-badge&logo=openai&logoColor=white" height="28" />
+  <img src="https://img.shields.io/badge/DevSecOps-FF5722?style=for-the-badge&logo=security&logoColor=white" height="28" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=bryanbaruck.bryanbaruck" height="28" />
 </p>
-
 
 ---
 
 ## Sobre Mim
 
+Engenheiro de Software focado em arquitetura de sistemas escaláveis e segurança. Atuo no desenvolvimento de soluções de alto impacto para grandes empresas (como Reebok, GWM e Carris Metropolitana), colaborando diretamente em squads de desenvolvimento. 
 
-Engenheiro de Software com **5 anos de experiência** entregando soluções completas e escaláveis. Atuação estratégica em sistemas de mobilidade urbana, backend automotivo e aplicações mobile de alto impacto.
+Sou um entusiasta do **Vibe Coding** e uso ferramentas como **Cursor e DeepSeek** para unir a velocidade da Inteligência Artificial com a solidez da arquitetura de software.
 
-- **Sistemas Core:** APIs robustas com Slim Framework, Twig e PostgreSQL/MySQL
-- **Mobile Engineering:** Flutter & Dart com foco em UI/UX e estado reativo
-- **Abordagem:** Sólida experiência em arquitetar, executar e validar soluções completas com autonomia total.
-- **Base Sólida:** Sempre apresentei notas excepcionais em todo o ensino médio.
+- **Sistemas Core:** APIs robustas com PHP (Slim, Laravel), Twig e SQL.
+- **Mobile Engineering:** Flutter & Dart com foco em UI/UX.
+- **DevSecOps:** Foco em segurança desde a concepção do código, com experiência prática em arquitetura defensiva.
+- **Projetos Reais:** Mais de **3.800 commits** e sistemas em produção. Veja os detalhes no meu <a href="https://github.com/bryanbarukdev/portfolio" target="_blank">repositório de Portfólio</a>.
 
 ---
 
@@ -33,12 +31,10 @@ Engenheiro de Software com **5 anos de experiência** entregando soluções comp
 
 | Projeto | Tecnologias | Impacto |
 |:--------|:------------|:--------|
-| **Carris Metropolitana** | PHP, Slim Framework, PostgreSQL | Desenvolvimento de APIs core e painéis de gestão para o sistema de transporte de Lisboa |
+| **CyberSec Study** | PHP, Python, Security | Plataforma educacional com +100 alunos e comunidade com +150 membros no Discord |
+| **Carris Metropolitana** | PHP, Slim Framework, SQL | Desenvolvimento de APIs core e painéis de gestão para o sistema de transporte de Lisboa |
 | **GWM Brasil** | PHP, JavaScript, Integração Smart TV | Arquitetura de sistemas backend e interfaces para a rede de concessionárias |
 | **Reebok Sports Club** | Flutter, Dart, Gerenciamento de Estado | Modernização técnica e estética completa do aplicativo oficial |
-| **Mini Passageiros** | Full-stack, PHP, Flutter, Gamificação | Criação de layout, APIs e banco de dados para jornada de aprendizado interativa |
-| **Tônica.ag** | Streaming, Infraestrutura de Vídeo, Áudio | Liderança técnica em transmissões ao vivo e operações para eventos corporativos |
-</div>
 
 ---
 
